@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroOS Arcade - Scene Builder</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-latest.js"></script>
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui-touch-punch/0.2.3/jquery.ui.touch-punch.min.js"></script>
+</head>
+
+<body>
+    <header>
+        <h1>AeroOS Arcade</h1>
+        <p>
+            Welcome to a Frutiger Aero-inspired game desktop. Launch one of the games below,
+            explore the interface, and try to beat your best scores.
+        </p>
+    </header>
+
+    <nav class="desktop-bar">
+        <a href="index.html">Home</a>
+        <span>|</span>
+        <a href="sceneBuilder.html">Scene Builder</a>
+        <span>|</span>
+        <a href="dodgeGame.html">Dodge Game</a>
+        <span>|</span>
+        <a href="reactionGame.html">Reaction Time</a>
+        <span>|</span>
+        <a href="highScores.html">High Scores</a>
+        <span>|</span>
+        <a href="readme.txt">ReadMe / About</a>
+    </nav>
+    <main>
+    <section class="game-window">
+        <h2>Scene Builder</h2>
+        <p class="game-description">
+            Build your own relaxing Aero-style scene by placing objects into the environment.
+        </p>
+
+        <div class="play-area scene-play-area">
+            <div id="scene">
+                <video id="bgVideo" autoplay muted loop playsinline>
+                    <source src="media/game-images/videobg.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+
+                <p class="piece" id="MoveMe1" data-start-left="20" data-start-top="320" style="left:20px; top:320px;">
+                    <img src="media/game-images/water.png" alt="water">
+                </p>
+                <p class="piece" id="MoveMe2" data-start-left="70" data-start-top="60" style="left:70px; top:60px;">
+                        <img src="media/game-images/bubble.png" alt="bubble">
+                </p>
+                <p class="piece" id="MoveMe3" data-start-left="220" data-start-top="90" style="left:220px; top:90px;">
+                        <img src="media/game-images/fish.png" alt="fish">
+                </p>
+                <p class="piece" id="MoveMe4" data-start-left="360" data-start-top="40" style="left:360px; top:40px;">
+                        <img src="media/game-images/sun.png" alt="sun">
+                </p>
+                <p class="piece" id="MoveMe5" data-start-left="480" data-start-top="220" style="left:480px; top:220px;">
+                        <img src="media/game-images/cd.png" alt="cd">
+                </p>
+                <p class="piece" id="MoveMe6" data-start-left="600" data-start-top="120" style="left:600px; top:120px;">
+                        <img src="media/game-images/dolphin.png" alt="dolphin">
+                </p>
+                <p class="piece" id="MoveMe7" data-start-left="120" data-start-top="200" style="left:120px; top:200px;">
+                        <img src="media/game-images/orb.png" alt="orb">
+                </p>
+            </div>
+        </div>
+        <div class="scene-controls-row">
+            <button id="reset" type="button" class="launch-btn">Reset Scene</button>
+        </div>
+    </section>
+</main>
+    <footer>
+        <p>&copy; 2026 Wabanung Bussey</p>
+    </footer>
+    <script src="js/sceneBuilder.js"></script>
+</body>
+
+</html>

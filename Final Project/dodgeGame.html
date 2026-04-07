@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroOS Arcade - Dodge Game</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>AeroOS Arcade</h1>
+        <p>
+            Welcome to a Frutiger Aero-inspired game desktop. Launch one of the games below,
+            explore the interface, and try to beat your best scores.
+        </p>
+    </header>
+
+    <nav class="desktop-bar">
+        <a href="index.html">Home</a>
+        <span>|</span>
+        <a href="sceneBuilder.html">Scene Builder</a>
+        <span>|</span>
+        <a href="dodgeGame.html">Dodge Game</a>
+        <span>|</span>
+        <a href="reactionGame.html">Reaction Time</a>
+        <span>|</span>
+        <a href="highScores.html">High Scores</a>
+        <span>|</span>
+        <a href="readme.txt">ReadMe / About</a>
+    </nav>
+
+    <main>
+        <section class="game-window">
+            <h2>Dodge Game</h2>
+            <p class="game-description">
+                Dodge the obstacles and survive as long as possible.
+            </p>
+
+            <div class="play-area dodge-play-area">
+                <div class="dodge-ui">
+                    <p id="gameStatus">Use arrow keys to dodge the obstacles!</p>
+                    <button id="restartBtn" class="launch-btn" type="button">Restart Game</button>
+                </div>
+
+                <canvas id="dodgeCanvas" width="700" height="360"></canvas>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Wabanung Bussey</p>
+    </footer>
+
+    <script src="js/dodgeGame.js"></script>
+</body>
+
+</html>

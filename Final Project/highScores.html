@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroOS Arcade - High Scores</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>AeroOS Arcade</h1>
+        <p>
+            Welcome to a Frutiger Aero-inspired game desktop. Launch one of the games below,
+            explore the interface, and try to beat your best scores.
+        </p>
+    </header>
+
+    <nav class="desktop-bar">
+        <a href="index.html">Home</a>
+        <span>|</span>
+        <a href="sceneBuilder.html">Scene Builder</a>
+        <span>|</span>
+        <a href="dodgeGame.html">Dodge Game</a>
+        <span>|</span>
+        <a href="reactionGame.html">Reaction Time</a>
+        <span>|</span>
+        <a href="highScores.html">High Scores</a>
+        <span>|</span>
+        <a href="readme.txt">ReadMe / About</a>
+    </nav>
+
+    <main>
+        <section class="game-window">
+            <h2>High Scores</h2>
+            <p class="game-description">Top scores from each game.</p>
+
+            <table class="score-table">
+                <tr>
+                    <th>Game</th>
+                    <th>Score</th>
+                </tr>
+
+                <tr>
+                    <td>Dodge Game</td>
+                    <td id="dodgeScore">0</td>
+                </tr>
+
+                <tr>
+                    <td>Reaction Time</td>
+                    <td id="reactionScore">0</td>
+                </tr>
+            </table>
+
+            <div class="scene-controls-row">
+                <button id="clearScores" class="launch-btn" type="button">Clear Scores</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+       <p>&copy; 2026 Wabanung Bussey</p>
+    </footer>
+
+    <script src="js/highScores.js"></script>
+</body>
+
+</html>
